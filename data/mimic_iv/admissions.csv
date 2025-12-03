@@ -1,0 +1,8 @@
+subject_id,hadm_id,admittime,dischtime,admission_type,admission_location,discharge_location,insurance,language,marital_status,race,chief_complaint
+1000123,20001,2150-06-15 08:30:00,2150-06-22 14:00:00,EMERGENCY,EMERGENCY ROOM,HOME,Medicare,ENGLISH,MARRIED,WHITE,Chest pain and shortness of breath
+1000456,20002,2151-03-10 14:15:00,2151-03-18 10:30:00,ELECTIVE,PHYSICIAN REFERRAL,HOME,Private,ENGLISH,SINGLE,BLACK,Scheduled knee replacement
+1000789,20003,2149-11-20 22:45:00,2149-12-01 09:00:00,EMERGENCY,EMERGENCY ROOM,SKILLED NURSING FACILITY,Medicare,ENGLISH,WIDOWED,WHITE,Altered mental status and fever
+1001000,20004,2150-08-05 06:00:00,2150-08-12 16:00:00,EMERGENCY,EMERGENCY ROOM,HOME,Medicaid,SPANISH,DIVORCED,HISPANIC,Abdominal pain and vomiting
+1001234,20005,2152-01-22 10:00:00,2152-01-25 12:00:00,URGENT,CLINIC REFERRAL,HOME,Private,ENGLISH,MARRIED,ASIAN,Severe headache and vision changes
+
+

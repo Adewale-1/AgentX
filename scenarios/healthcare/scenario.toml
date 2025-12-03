@@ -1,0 +1,15 @@
+# This file configures a clinical assessment scenario
+
+[green_agent]
+endpoint = "http://127.0.0.1:9019"
+cmd = "python -m healthcare_agent.green_executor --host 127.0.0.1 --port 9019"
+
+[task]
+patient_id = 1000123
+task_type = "general_assessment"
+time_horizon_hours = 24
+query = "Provide an initial assessment of this patient presenting with chest pain"
+
+[task.context]
+urgency = "high"
+department = "emergency"
